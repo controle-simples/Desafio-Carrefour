@@ -1,0 +1,15 @@
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Domain\bin\Debug\net8.0\CarlosAOliveira.Developer.Domain.deps.json
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Domain\bin\Debug\net8.0\CarlosAOliveira.Developer.Domain.dll
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Domain\bin\Debug\net8.0\CarlosAOliveira.Developer.Domain.pdb
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Domain\bin\Debug\net8.0\CarlosAOliveira.Developer.Common.dll
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Domain\bin\Debug\net8.0\CarlosAOliveira.Developer.Common.pdb
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Domain\obj\Debug\net8.0\CarlosAOliveira.Developer.Domain.csproj.AssemblyReference.cache
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Domain\obj\Debug\net8.0\CarlosAOliveira.Developer.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Domain\obj\Debug\net8.0\CarlosAOliveira.Developer.Domain.AssemblyInfoInputs.cache
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Domain\obj\Debug\net8.0\CarlosAOliveira.Developer.Domain.AssemblyInfo.cs
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Domain\obj\Debug\net8.0\CarlosAOliveira.Developer.Domain.csproj.CoreCompileInputs.cache
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Domain\obj\Debug\net8.0\CarlosAO.2D1225EE.Up2Date
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Domain\obj\Debug\net8.0\CarlosAOliveira.Developer.Domain.dll
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Domain\obj\Debug\net8.0\refint\CarlosAOliveira.Developer.Domain.dll
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Domain\obj\Debug\net8.0\CarlosAOliveira.Developer.Domain.pdb
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Domain\obj\Debug\net8.0\ref\CarlosAOliveira.Developer.Domain.dll

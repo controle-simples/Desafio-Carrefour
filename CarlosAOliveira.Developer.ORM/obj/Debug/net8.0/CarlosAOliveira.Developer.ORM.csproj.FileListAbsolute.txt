@@ -1,0 +1,17 @@
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.ORM\obj\Debug\net8.0\CarlosAOliveira.Developer.ORM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.ORM\obj\Debug\net8.0\CarlosAOliveira.Developer.ORM.AssemblyInfoInputs.cache
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.ORM\obj\Debug\net8.0\CarlosAOliveira.Developer.ORM.AssemblyInfo.cs
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.ORM\obj\Debug\net8.0\CarlosAOliveira.Developer.ORM.csproj.CoreCompileInputs.cache
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.ORM\bin\Debug\net8.0\CarlosAOliveira.Developer.ORM.deps.json
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.ORM\bin\Debug\net8.0\CarlosAOliveira.Developer.ORM.dll
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.ORM\bin\Debug\net8.0\CarlosAOliveira.Developer.ORM.pdb
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.ORM\bin\Debug\net8.0\CarlosAOliveira.Developer.Common.dll
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.ORM\bin\Debug\net8.0\CarlosAOliveira.Developer.Domain.dll
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.ORM\bin\Debug\net8.0\CarlosAOliveira.Developer.Domain.pdb
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.ORM\bin\Debug\net8.0\CarlosAOliveira.Developer.Common.pdb
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.ORM\obj\Debug\net8.0\CarlosAOliveira.Developer.ORM.csproj.AssemblyReference.cache
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.ORM\obj\Debug\net8.0\CarlosAO.C77513B1.Up2Date
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.ORM\obj\Debug\net8.0\CarlosAOliveira.Developer.ORM.dll
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.ORM\obj\Debug\net8.0\refint\CarlosAOliveira.Developer.ORM.dll
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.ORM\obj\Debug\net8.0\CarlosAOliveira.Developer.ORM.pdb
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.ORM\obj\Debug\net8.0\ref\CarlosAOliveira.Developer.ORM.dll

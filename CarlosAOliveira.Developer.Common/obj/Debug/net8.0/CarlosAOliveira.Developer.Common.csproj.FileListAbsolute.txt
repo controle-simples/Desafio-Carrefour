@@ -1,0 +1,12 @@
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Common\bin\Debug\net8.0\CarlosAOliveira.Developer.Common.deps.json
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Common\bin\Debug\net8.0\CarlosAOliveira.Developer.Common.dll
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Common\bin\Debug\net8.0\CarlosAOliveira.Developer.Common.pdb
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Common\obj\Debug\net8.0\CarlosAOliveira.Developer.Common.csproj.AssemblyReference.cache
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Common\obj\Debug\net8.0\CarlosAOliveira.Developer.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Common\obj\Debug\net8.0\CarlosAOliveira.Developer.Common.AssemblyInfoInputs.cache
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Common\obj\Debug\net8.0\CarlosAOliveira.Developer.Common.AssemblyInfo.cs
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Common\obj\Debug\net8.0\CarlosAOliveira.Developer.Common.csproj.CoreCompileInputs.cache
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Common\obj\Debug\net8.0\CarlosAOliveira.Developer.Common.dll
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Common\obj\Debug\net8.0\refint\CarlosAOliveira.Developer.Common.dll
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Common\obj\Debug\net8.0\CarlosAOliveira.Developer.Common.pdb
+C:\Projetos\CarlosAOliveira.DesafioTecnico\CarlosAOliveira.Developer.Common\obj\Debug\net8.0\ref\CarlosAOliveira.Developer.Common.dll
