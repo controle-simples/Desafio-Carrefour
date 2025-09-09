@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "I+EStG3N0nw=",
+  "dgSpecHash": "o+RAt/JrzdY=",
   "success": true,
-  "projectFilePath": "C:\\Projetos\\Desafio-Carrefour\\CarlosAOliveira.Developer.Tests\\CarlosAOliveira.Developer.Tests.csproj",
+  "projectFilePath": "C:\\Projetos\\desafio-carrefour\\CarlosAOliveira.Developer.Tests\\CarlosAOliveira.Developer.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\carlo\\.nuget\\packages\\bogus\\35.6.1\\bogus.35.6.1.nupkg.sha512",
     "C:\\Users\\carlo\\.nuget\\packages\\castle.core\\5.1.1\\castle.core.5.1.1.nupkg.sha512",

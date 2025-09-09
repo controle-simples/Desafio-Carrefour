@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "G5UxGkwq1WE=",
+  "dgSpecHash": "2zCUCDWHaOE=",
   "success": true,
-  "projectFilePath": "C:\\Projetos\\Desafio-Carrefour\\CarlosAOliveira.Developer.Common\\CarlosAOliveira.Developer.Common.csproj",
+  "projectFilePath": "C:\\Projetos\\desafio-carrefour\\CarlosAOliveira.Developer.Common\\CarlosAOliveira.Developer.Common.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\carlo\\.nuget\\packages\\fluentvalidation\\12.0.0\\fluentvalidation.12.0.0.nupkg.sha512",
     "C:\\Users\\carlo\\.nuget\\packages\\mediatr\\13.0.0\\mediatr.13.0.0.nupkg.sha512",

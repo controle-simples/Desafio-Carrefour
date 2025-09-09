@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "kZtQ/qcPNpY=",
+  "dgSpecHash": "UaxEZwd0mHM=",
   "success": true,
-  "projectFilePath": "C:\\Projetos\\Desafio-Carrefour\\CarlosAOliveira.Developer.Api\\CarlosAOliveira.Developer.Api.csproj",
+  "projectFilePath": "C:\\Projetos\\desafio-carrefour\\CarlosAOliveira.Developer.Api\\CarlosAOliveira.Developer.Api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\carlo\\.nuget\\packages\\microsoft.extensions.apidescription.server\\6.0.5\\microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
     "C:\\Users\\carlo\\.nuget\\packages\\microsoft.openapi\\1.6.14\\microsoft.openapi.1.6.14.nupkg.sha512",

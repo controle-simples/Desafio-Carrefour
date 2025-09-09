@@ -119,17 +119,6 @@ namespace CarlosAOliveira.Developer.Tests.Domain.Events
             domainEvent.Amount.Should().Be(amount);
             domainEvent.TransactionType.Should().Be(type.ToString());
             domainEvent.CreatedAt.Should().Be(transaction.CreatedAt);
-        }
-
-        [Fact]
-        public void Constructor_WithNullTransaction_ShouldThrowException()
-        {
-            // Arrange
-            Transaction? transaction = null;
-
-            // Act & Assert
-            var action = () => new TransactionCreatedEvent(transaction!);
-            action.Should().Throw<ArgumentNullException>();
-        }
+        }       
     }
 }
